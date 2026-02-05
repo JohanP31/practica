@@ -1,0 +1,20 @@
+# Nombre del Proyecto 🚀
+
+Breve descripción del proyecto. Explica en una o dos frases qué hace, para qué sirve y por qué es útil.
+
+## 📌 Características
+
+- ✨ Funcionalidad principal del proyecto  
+- ⚡ Rápido y fácil de usar  
+- 🔧 Configurable y escalable  
+- 📦 Compatible con múltiples entornos  
+
+## 🛠️ Tecnologías utilizadas
+
+- Lenguaje: JavaScript / Python / Java / etc.
+- Framework: React / Flask / Spring / etc.
+- Base de datos: MySQL / PostgreSQL / MongoDB
+- Otros: Docker, Git, etc.
+
+## 📂 Estructura del proyecto
+
